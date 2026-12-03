@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>Eden Chiropractic homepage mockup (design preview, not live)</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--green:#4f674f;--green-d:#3b4f3b;--amber:#F49D1A;--cream:#fff8db;--sage:#c4d8c4;--ink:#383838;--body:#374151}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:"Cormorant",Georgia,serif;font-size:21px;line-height:1.5;color:var(--body);background:#fff}
+h1,h2,h3,.cin{font-family:"Cinzel",Georgia,serif;color:var(--ink);line-height:1.2;margin:0 0 .5em}
+img{max-width:100%;display:block}a{color:var(--green)}
+.banner{background:#111827;color:#fff;text-align:center;font:600 14px/1.4 system-ui,sans-serif;padding:8px 12px;letter-spacing:.02em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 22px}
+header.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 22px;max-width:1120px;margin:0 auto}
+header.top .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+header.top img{width:54px;height:54px}
+header.top .name{font-family:Cinzel,serif;font-weight:700;color:var(--ink);font-size:20px;letter-spacing:.04em}
+.btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-family:Cinzel,serif;font-weight:700;font-size:15px;letter-spacing:.06em;padding:15px 26px;border-radius:999px}
+.btn:hover{background:var(--green-d)}.btn.amber{background:var(--amber);color:#2b2b2b}.btn.ghost{background:transparent;color:var(--green);border:2px solid var(--green)}
+nav.top a.call{font-family:Cinzel,serif;font-weight:700;color:var(--green);text-decoration:none;font-size:17px}
+.hero{background:linear-gradient(180deg,var(--cream),#fff);padding:56px 0 64px}
+.hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.eyebrow{font:700 13px/1 system-ui,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--green);margin-bottom:18px}
+.hero h1{font-size:clamp(32px,5vw,54px)}
+.hero p.lead{font-size:24px;max-width:34em}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.hero .photo{border-radius:28px;overflow:hidden;box-shadow:0 18px 50px rgba(79,103,79,.25);aspect-ratio:4/5;background:var(--sage)}
+.hero .photo img{width:100%;height:100%;object-fit:cover}
+.proof{background:var(--green);color:#fff;padding:22px 0}
+.proof .row{display:flex;flex-wrap:wrap;gap:12px 38px;justify-content:center;font-family:Cinzel,serif;font-size:15px;letter-spacing:.08em;text-align:center}
+section{padding:72px 0}
+section.alt{background:var(--cream)}section.sage{background:#eef4ee}
+h2{font-size:clamp(26px,3.6vw,38px)}
+.center{text-align:center}.narrow{max-width:760px;margin-left:auto;margin-right:auto}
+.who{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
+.card{background:#fff;border-radius:22px;padding:28px;box-shadow:0 6px 24px rgba(0,0,0,.06);border-top:5px solid var(--amber)}
+.card h3{font-size:19px}
+.stories{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
+.video{aspect-ratio:16/10;border:2px dashed var(--green);border-radius:20px;background:repeating-linear-gradient(45deg,#f6faf6,#f6faf6 12px,#eef4ee 12px,#eef4ee 24px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px;color:var(--green-d)}
+.video b{font-family:Cinzel,serif;font-size:15px;letter-spacing:.08em}
+.video span{font:14px/1.4 system-ui,sans-serif;margin-top:8px}
+.ph-note{font:600 13px/1.4 system-ui,sans-serif;color:#7a5200;background:#fff3cf;border-radius:8px;padding:10px 14px;margin-top:22px;display:inline-block}
+.reviews{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:34px}
+blockquote{margin:0;background:#fff;border-radius:22px;padding:28px;box-shadow:0 6px 24px rgba(0,0,0,.06);font-size:22px;font-style:italic}
+blockquote cite{display:block;margin-top:14px;font:700 14px system-ui,sans-serif;font-style:normal;letter-spacing:.06em;color:var(--green)}
+.big{font-family:Cinzel,serif;font-size:clamp(34px,5vw,54px);color:var(--green);font-weight:700}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px;counter-reset:s}
+.steps .card{counter-increment:s;border-top:none;border-left:5px solid var(--green)}
+.steps .card:before{content:counter(s);display:block;font-family:Cinzel,serif;font-size:34px;color:var(--amber);font-weight:700}
+.docs{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:34px}
+.doc{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.06)}
+.doc img{width:100%;aspect-ratio:4/3;object-fit:cover}.doc div{padding:22px 26px}
+.doc h3{font-size:20px;margin-bottom:.2em}
+.office{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
+.office img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.visit{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.hours{font:17px/1.9 system-ui,sans-serif}.hours b{display:inline-block;min-width:110px}
+.final{background:var(--green);color:#fff;text-align:center;padding:76px 0}
+.final h2{color:#fff}.final p{max-width:34em;margin:0 auto 26px;font-size:23px}
+footer{background:#111827;color:#cbd5e1;font:14px/1.7 system-ui,sans-serif;padding:34px 0;text-align:center}
+footer a{color:#fff}
+.disc{font-size:15px;opacity:.85;margin-top:14px;font-family:system-ui,sans-serif}
+@media(max-width:860px){body{font-size:19px}.hero .grid,.visit,.docs{grid-template-columns:1fr}.who,.stories,.steps,.office{grid-template-columns:1fr}.reviews{grid-template-columns:1fr}.hero .photo{aspect-ratio:4/3;order:-1}header.top .name{font-size:15px}section{padding:52px 0}}
+</style></head><body>
+<div class="banner">Design preview, not live. Homepage mockup for review only. Placeholders mark where Dr. Abigail's videos and stories will go.</div>
+<header class="top">
+ <a class="brand" href="#"><img src="https://www.edenchiropracticfl.com/wp-content/uploads/2025/07/round-logo.svg" alt="Eden Chiropractic logo"><span class="name">EDEN CHIROPRACTIC</span></a>
+ <nav class="top"><a class="call" href="tel:+18138158135">(813) 815-8135</a></nav>
+</header>
+
+<div class="hero"><div class="wrap grid">
+ <div>
+  <div class="eyebrow">Wesley Chapel, FL &middot; Neurodivergent kids</div>
+  <h1>Your child is not broken. Their nervous system is overwhelmed.</h1>
+  <p class="lead">Eden Chiropractic is a Wesley Chapel family chiropractic office that helps kids with ADHD, ADD, autism and other neurodivergent kids, and the parents who are tired of being told to just manage it.</p>
+  <p class="lead" style="font-size:21px">Gentle, neurologically focused Gonstead care, built around your child and your story. You will be heard here.</p>
+  <div class="ctas"><a class="btn amber" href="#consult">Book a free consultation</a><a class="btn ghost" href="#stories">Watch real families</a></div>
+ </div>
+ <div class="photo"><img src="https://www.edenchiropracticfl.com/wp-content/uploads/2025/07/kids-chiropractor-wesley-chapel.webp" alt="Child at Eden Chiropractic in Wesley Chapel"></div>
+</div></div>
+
+<div class="proof"><div class="wrap row"><span>2,550 HAPPY PATIENTS SERVED</span><span>GONSTEAD CERTIFIED</span><span>WEBSTER CERTIFIED</span><span>OPEN LATE</span></div></div>
+
+<section><div class="wrap narrow center">
+ <div class="eyebrow">Who we are for</div>
+ <h2>If you have been searching for answers, you are in the right place.</h2>
+ <p>You have probably heard it all. Try this, wait and see, here is another prescription. At Eden, we start by listening to your story, then we look at how your child's nervous system is handling stress. When a body is stuck in overload, focus, sleep, mood and big feelings can all feel harder. We do not see that as a bad kid. We see a child who needs support.</p>
+</div>
+<div class="wrap who">
+ <div class="card"><h3>Kids with ADHD or ADD</h3><p>Trouble focusing, constant motion, impulsive moments, and a parent who is worn out. We look for sources of stress in the nervous system and support it gently.</p></div>
+ <div class="card"><h3>Kids on the autism spectrum</h3><p>Sensory overload, big reactions, and a child who cannot always tell you what is wrong. Our care is calm, patient and at your child's pace.</p></div>
+ <div class="card"><h3>Other neurodivergent kids</h3><p>Sleep struggles, meltdowns, sensory sensitivities and more. Every child is different, so every plan is built just for yours.</p></div>
+</div></section>
+
+<section class="alt" id="stories"><div class="wrap center">
+ <div class="eyebrow">Success stories</div>
+ <h2>Real families, in their own words.</h2>
+ <p class="narrow">Videos and written stories from parents of the children we serve will live here. Each one is a real family, with their permission.</p>
+ <div class="stories">
+  <div class="video"><b>PLACEHOLDER</b><span>Parent video story 1<br>(to come from Dr. Abigail)</span></div>
+  <div class="video"><b>PLACEHOLDER</b><span>Parent video story 2<br>(to come from Dr. Abigail)</span></div>
+  <div class="video"><b>PLACEHOLDER</b><span>Parent video story 3<br>(to come from Dr. Abigail)</span></div>
+ </div>
+ <div class="ph-note">Placeholders only. No invented testimonials or patients. Every child is different and results vary.</div>
+ <div class="reviews" style="text-align:left">
+  <blockquote>They are unbelievable! So good with babies and children. My daughter is a few months old and has many issues, and they have helped her so much.<cite>COURTNEY M.</cite></blockquote>
+  <blockquote>We absolutely love Dr. Thomas!! He is wonderful with my Level 8 gymnast. He has helped her so much. He takes his time and only does what is needed. We are so happy with our treatment plan.<cite>SARA S.</cite></blockquote>
+  <blockquote>Dr. Thomas and his staff have been wonderful. They are friendly, caring and professional in all they do.<cite>JASON S.</cite></blockquote>
+  <blockquote>We continue to receive great service and my body continues to heal! Thomas and Abigail are amazing doctors!<cite>JUSTIN N.</cite></blockquote>
+ </div>
+ <p style="margin-top:28px"><span class="big">2,550</span><br><span class="cin" style="letter-spacing:.1em;font-size:15px">HAPPY PATIENTS SERVED</span></p>
+</div></section>
+
+<section><div class="wrap">
+ <div class="center narrow"><div class="eyebrow">How it works</div><h2>No guessing. No cookie cutter adjustments.</h2>
+ <p>We look for the root cause of your child's struggles and support the nervous system so the body can do what it was designed to do.</p></div>
+ <div class="steps">
+  <div class="card"><h3>We listen</h3><p>We start with your story and your child's health history. You are heard, loved and cared for from the first visit.</p></div>
+  <div class="card"><h3>We look closely</h3><p>Postural assessment, palpation, instrumentation and X-rays help us find where your child's nervous system needs support.</p></div>
+  <div class="card"><h3>We build the plan</h3><p>Specific, gentle Gonstead care designed for what your child needs, with your questions answered along the way.</p></div>
+ </div>
+ <p class="center" style="margin-top:28px"><a class="btn" href="#consult">What to expect at the first visit</a></p>
+</div></section>
+
+<section class="sage"><div class="wrap">
+ <div class="center narrow"><div class="eyebrow">Meet your doctors</div><h2>Dr. Abigail and Dr. Thomas Farrar</h2>
+ <p>Where friends become family, hope becomes healing, and knowledge becomes empowerment.</p></div>
+ <div class="docs">
+  <div class="doc"><img src="https://www.edenchiropracticfl.com/wp-content/uploads/2025/07/abigail-farrar-dc.webp" alt="Dr. Abigail Farrar"><div><h3>Dr. Abigail Farrar</h3><p>Webster certified and a genuine Gonstead chiropractor, giving families the gold standard of chiropractic care on every visit.</p></div></div>
+  <div class="doc"><img src="https://www.edenchiropracticfl.com/wp-content/uploads/2025/07/thomas-farrar-dc.webp" alt="Dr. Thomas Farrar"><div><h3>Dr. Thomas Farrar</h3><p>Trained in cranial work as well as the Gonstead system, so every child gets the gold standard of chiropractic care on every visit.</p></div></div>
+ </div>
+ <div class="ph-note" style="display:block;text-align:center">Bio text above is quoted from the current Eden site. Full bios and Dr. Abigail's own words to be dropped in word for word.</div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="center narrow"><div class="eyebrow">Our home</div><h2>A place where your child can relax.</h2></div>
+ <div class="office">
+  <img src="https://www.edenchiropracticfl.com/wp-content/uploads/2025/07/Eden-Chiropractic-Office-Tour-1.webp" alt="Eden Chiropractic office tour" loading="lazy">
+  <img src="https://www.edenchiropracticfl.com/wp-content/uploads/2025/07/Eden-Chiropractic-Office-Tour-3.webp" alt="Eden Chiropractic office tour" loading="lazy">
+  <img src="https://www.edenchiropracticfl.com/wp-content/uploads/2025/07/Eden-Chiropractic-Office-Tour-5.webp" alt="Eden Chiropractic office tour" loading="lazy">
+ </div>
+</div></section>
+
+<section class="alt" id="consult"><div class="wrap visit">
+ <div><div class="eyebrow">Visit us</div><h2>Come say hello.</h2>
+  <p><b>Eden Chiropractic</b><br>29141 Chapel Park Dr, Wesley Chapel, FL<br><a href="tel:+18138158135">(813) 815-8135</a></p>
+  <p><a class="btn" href="tel:+18138158135">Call to book a free consultation</a></p></div>
+ <div class="hours"><b>Monday</b> 2 PM - 7 PM<br><b>Tuesday</b> 8 AM - 12 PM | 2 PM - 7 PM<br><b>Wednesday</b> 2 PM - 7 PM<br><b>Thursday</b> 8 AM - 12 PM | 2 PM - 7 PM<br><b>Friday</b> Closed<br><b>Sat, Sun</b> Closed</div>
+</div></section>
+
+<div class="final"><div class="wrap">
+ <h2>You do not have to figure this out alone.</h2>
+ <p>Tell us your child's story. We will listen, answer your questions, and help you decide what comes next.</p>
+ <a class="btn amber" href="tel:+18138158135">Book a free consultation</a>
+ <div class="disc">Every child is different, and results vary from child to child.</div>
+</div></div>
+<footer><div class="wrap">Eden Chiropractic, 29141 Chapel Park Dr, Wesley Chapel, FL &middot; (813) 815-8135<br>Design preview by Local Ember. Not live. Photos, logo, reviews and hours are from the current Eden site.</div></footer>
+</body></html>
