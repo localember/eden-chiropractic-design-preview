@@ -13,7 +13,7 @@ img{max-width:100%;display:block}a{color:var(--green)}
 .wrap{max-width:1120px;margin:0 auto;padding:0 22px}
 header.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 22px;max-width:1120px;margin:0 auto}
 header.top .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
-header.top img{width:54px;height:54px}
+header.top img{width:54px;height:54px;object-fit:contain}
 header.top .name{font-family:Cinzel,serif;font-weight:700;color:var(--ink);font-size:20px;letter-spacing:.04em}
 .btn{display:inline-block;background:var(--green);color:#fff;text-decoration:none;font-family:Cinzel,serif;font-weight:700;font-size:15px;letter-spacing:.06em;padding:15px 26px;border-radius:999px}
 .btn:hover{background:var(--green-d)}.btn.amber{background:var(--amber);color:#2b2b2b}.btn.ghost{background:transparent;color:var(--green);border:2px solid var(--green)}
@@ -49,7 +49,7 @@ blockquote cite{display:block;margin-top:14px;font:700 14px system-ui,sans-serif
 .steps .card:before{content:counter(s);display:block;font-family:Cinzel,serif;font-size:34px;color:var(--amber);font-weight:700}
 .docs{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:34px}
 .doc{background:#fff;border-radius:22px;overflow:hidden;box-shadow:0 6px 24px rgba(0,0,0,.06)}
-.doc img{width:100%;aspect-ratio:4/3;object-fit:cover}.doc div{padding:22px 26px}
+.doc img{width:100%;aspect-ratio:4/3;object-fit:cover;object-position:center 15%}.doc div{padding:22px 26px}
 .doc h3{font-size:20px;margin-bottom:.2em}
 .office{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:30px}
 .office img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%}
@@ -64,7 +64,7 @@ footer a{color:#fff}
 </style></head><body>
 <div class="banner">Design preview, not live. Homepage mockup for review only. Placeholders mark where Dr. Abigail's videos and stories will go.</div>
 <header class="top">
- <a class="brand" href="#"><img src="https://www.edenchiropracticfl.com/wp-content/uploads/2025/07/round-logo.svg" alt="Eden Chiropractic logo"><span class="name">EDEN CHIROPRACTIC</span></a>
+ <a class="brand" href="#"><img src="images/logo.png" alt="Eden Chiropractic logo"><span class="name">EDEN CHIROPRACTIC</span></a>
  <nav class="top"><a class="call" href="tel:+18138158135">(813) 815-8135</a></nav>
 </header>
 
@@ -76,7 +76,7 @@ footer a{color:#fff}
   <p class="lead" style="font-size:21px">Gentle, neurologically focused Gonstead care, built around your child and your story. You will be heard here.</p>
   <div class="ctas"><a class="btn amber" href="#consult">Book a free consultation</a><a class="btn ghost" href="#stories">Watch real families</a></div>
  </div>
- <div class="photo"><img src="https://www.edenchiropracticfl.com/wp-content/uploads/2025/07/kids-chiropractor-wesley-chapel.webp" alt="Child at Eden Chiropractic in Wesley Chapel"></div>
+ <div class="photo"><img src="images/hero-thomas-baby.webp" alt="Child at Eden Chiropractic in Wesley Chapel"></div>
 </div></div>
 
 <div class="proof"><div class="wrap row"><span>2,550 HAPPY PATIENTS SERVED</span><span>GONSTEAD CERTIFIED</span><span>WEBSTER CERTIFIED</span><span>OPEN LATE</span></div></div>
@@ -126,8 +126,8 @@ footer a{color:#fff}
  <div class="center narrow"><div class="eyebrow">Meet your doctors</div><h2>Dr. Abigail and Dr. Thomas Farrar</h2>
  <p>Where friends become family, hope becomes healing, and knowledge becomes empowerment.</p></div>
  <div class="docs">
-  <div class="doc"><img src="https://www.edenchiropracticfl.com/wp-content/uploads/2025/07/abigail-farrar-dc.webp" alt="Dr. Abigail Farrar"><div><h3>Dr. Abigail Farrar</h3><p>Webster certified and a genuine Gonstead chiropractor, giving families the gold standard of chiropractic care on every visit.</p></div></div>
-  <div class="doc"><img src="https://www.edenchiropracticfl.com/wp-content/uploads/2025/07/thomas-farrar-dc.webp" alt="Dr. Thomas Farrar"><div><h3>Dr. Thomas Farrar</h3><p>Trained in cranial work as well as the Gonstead system, so every child gets the gold standard of chiropractic care on every visit.</p></div></div>
+  <div class="doc"><img src="images/abigail-farrar.webp" alt="Dr. Abigail Farrar"><div><h3>Dr. Abigail Farrar</h3><p>Webster certified and a genuine Gonstead chiropractor, giving families the gold standard of chiropractic care on every visit.</p></div></div>
+  <div class="doc"><img src="images/thomas-farrar.webp" alt="Dr. Thomas Farrar"><div><h3>Dr. Thomas Farrar</h3><p>Trained in cranial work as well as the Gonstead system, so every child gets the gold standard of chiropractic care on every visit.</p></div></div>
  </div>
  <div class="ph-note" style="display:block;text-align:center">Bio text above is quoted from the current Eden site. Full bios and Dr. Abigail's own words to be dropped in word for word.</div>
 </div></section>
@@ -135,9 +135,9 @@ footer a{color:#fff}
 <section><div class="wrap">
  <div class="center narrow"><div class="eyebrow">Our home</div><h2>A place where your child can relax.</h2></div>
  <div class="office">
-  <img src="https://www.edenchiropracticfl.com/wp-content/uploads/2025/07/Eden-Chiropractic-Office-Tour-1.webp" alt="Eden Chiropractic office tour" loading="lazy">
-  <img src="https://www.edenchiropracticfl.com/wp-content/uploads/2025/07/Eden-Chiropractic-Office-Tour-3.webp" alt="Eden Chiropractic office tour" loading="lazy">
-  <img src="https://www.edenchiropracticfl.com/wp-content/uploads/2025/07/Eden-Chiropractic-Office-Tour-5.webp" alt="Eden Chiropractic office tour" loading="lazy">
+  <img src="images/office-exterior.webp" alt="Eden Chiropractic office exterior">
+  <img src="images/office-family.webp" alt="Dr. Thomas Farrar with a mom and two kids in the office">
+  <img src="images/office-lobby.webp" alt="Dr. Thomas and Dr. Abigail Farrar in the lobby">
  </div>
 </div></section>
 
@@ -154,5 +154,5 @@ footer a{color:#fff}
  <a class="btn amber" href="tel:+18138158135">Book a free consultation</a>
  <div class="disc">Every child is different, and results vary from child to child.</div>
 </div></div>
-<footer><div class="wrap">Eden Chiropractic, 29141 Chapel Park Dr, Wesley Chapel, FL &middot; (813) 815-8135<br>Design preview by Local Ember. Not live. Photos, logo, reviews and hours are from the current Eden site.</div></footer>
+<footer><div class="wrap">Eden Chiropractic, 29141 Chapel Park Dr, Wesley Chapel, FL &middot; (813) 815-8135<br>Design preview by Local Ember. Not live. Photos, logo, reviews and hours are from Eden Chiropractic.</div></footer>
 </body></html>
