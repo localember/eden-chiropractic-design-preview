@@ -60,6 +60,24 @@ blockquote cite{display:block;margin-top:14px;font:700 14px system-ui,sans-serif
 footer{background:#111827;color:#cbd5e1;font:14px/1.7 system-ui,sans-serif;padding:34px 0;text-align:center}
 footer a{color:#fff}
 .disc{font-size:15px;opacity:.85;margin-top:14px;font-family:system-ui,sans-serif}
+.hero{background:linear-gradient(135deg,var(--green-d),var(--green));color:#fff}
+.hero h1,.hero .lead{color:#fff}.hero .eyebrow{color:var(--sage)}
+.hero .btn.ghost{color:#fff;border-color:#fff}.hero .btn.ghost:hover{background:#fff;color:var(--green-d)}
+.hero .photo{box-shadow:0 18px 50px rgba(0,0,0,.35)}
+section.green{background:var(--green);color:#fff}section.green h2,section.green h3{color:#fff}section.green .eyebrow{color:var(--sage)}
+section.green .card{color:var(--body);border-top-color:var(--amber)}section.green .card h3{color:var(--ink)}
+section.green .btn.amber{margin-top:8px}
+section.sagebg{background:var(--sage)}
+.who4{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;margin-top:34px}
+.who4 .card{text-align:left}
+.quote{font-style:italic;font-size:22px;color:var(--green-d);margin:0 0 .6em}
+.three{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:34px}
+.spec{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:30px}
+.spec a.card{display:block;text-decoration:none;color:var(--body);border-top:5px solid var(--green)}
+.spec a.card:hover{box-shadow:0 10px 30px rgba(79,103,79,.25)}
+.spec .more{font:700 14px system-ui,sans-serif;letter-spacing:.06em;color:var(--green)}
+.therapy{margin-top:30px;background:rgba(255,255,255,.12);border-left:5px solid var(--amber);border-radius:12px;padding:18px 24px;font-size:22px}
+@media(max-width:860px){.who4,.three,.spec{grid-template-columns:1fr}}
 @media(max-width:860px){body{font-size:19px}.hero .grid,.visit,.docs{grid-template-columns:1fr}.who,.stories,.steps,.office{grid-template-columns:1fr}.reviews{grid-template-columns:1fr}.hero .photo{aspect-ratio:4/3;order:-1}header.top .name{font-size:15px}section{padding:52px 0}}
 </style></head><body>
 <div class="banner">Design preview, not live. Homepage mockup for review only. Placeholders mark where Dr. Abigail's videos and stories will go.</div>
@@ -81,15 +99,18 @@ footer a{color:#fff}
 
 <div class="proof"><div class="wrap row"><span>2,550 HAPPY PATIENTS SERVED</span><span>GONSTEAD CERTIFIED</span><span>WEBSTER CERTIFIED</span><span>OPEN LATE</span></div></div>
 
-<section><div class="wrap narrow center">
- <div class="eyebrow">Who we are for</div>
- <h2>If you have been searching for answers, you are in the right place.</h2>
- <p>You have probably heard it all. Try this, wait and see, here is another prescription. At Eden, we start by listening to your story, then we look at how your child's nervous system is handling stress. When a body is stuck in overload, focus, sleep, mood and big feelings can all feel harder. We do not see that as a bad kid. We see a child who needs support.</p>
-</div>
-<div class="wrap who">
- <div class="card"><h3>Kids with ADHD or ADD</h3><p>Trouble focusing, constant motion, impulsive moments, and a parent who is worn out. We look for sources of stress in the nervous system and support it gently.</p></div>
- <div class="card"><h3>Kids on the autism spectrum</h3><p>Sensory overload, big reactions, and a child who cannot always tell you what is wrong. Our care is calm, patient and at your child's pace.</p></div>
- <div class="card"><h3>Other neurodivergent kids</h3><p>Sleep struggles, meltdowns, sensory sensitivities and more. Every child is different, so every plan is built just for yours.</p></div>
+<section class="green" id="who"><div class="wrap center">
+ <div class="narrow"><div class="eyebrow">Who we are for</div>
+ <h2>If any of this sounds like your home, you are in the right place.</h2>
+ <p>You have probably heard it all. Try this, wait and see, here is another prescription. At Eden, we start by listening to your story, then we look at how your child's nervous system is handling stress. We do not see a bad kid. We see a child who needs support.</p></div>
+ <div class="who4">
+  <div class="card"><p class="quote">"Every little thing turns into a meltdown."</p><h3>Big feelings and meltdowns</h3><p>When your child's body is stuck in overload, small moments can feel huge. We care for the nervous system so your child has more room to cope.</p></div>
+  <div class="card"><p class="quote">"Bedtime takes hours, and we are all exhausted."</p><h3>Sleep struggles</h3><p>Restless nights wear out the whole family. We look at how your child's nervous system is handling stress, gently and at their pace.</p></div>
+  <div class="card"><p class="quote">"Tags, noise and crowds are too much for them."</p><h3>Sensory overload</h3><p>Sounds, textures and busy places can be a lot. Our care is calm and patient, with no rushing and no surprises.</p></div>
+  <div class="card"><p class="quote">"They want to focus, but their body will not let them."</p><h3>Focus and constant motion</h3><p>For kids with ADHD or ADD, we look for sources of stress in the nervous system and support it, one specific adjustment at a time.</p></div>
+ </div>
+ <p style="font:600 13px system-ui,sans-serif;opacity:.85;margin-top:18px">The lines in quotes are common parent thoughts written as examples. They are not testimonials.</p>
+ <div class="therapy narrow" style="text-align:left">Our care works alongside OT, speech and the other therapy your child already has. We care for the nervous system. We do not claim to treat or cure autism or ADHD, and every child is different.</div>
 </div></section>
 
 <section class="alt" id="stories"><div class="wrap center">
@@ -111,12 +132,32 @@ footer a{color:#fff}
  <p style="margin-top:28px"><span class="big">2,550</span><br><span class="cin" style="letter-spacing:.1em;font-size:15px">HAPPY PATIENTS SERVED</span></p>
 </div></section>
 
+<section class="sagebg" id="family"><div class="wrap">
+ <div class="center narrow"><div class="eyebrow">The whole Eden family</div><h2>Kids are our focus. Families are our joy.</h2>
+ <p>Many of our neurodivergent families bring along a baby, a sibling, or a mom who is expecting. Eden cares for the whole family under one roof.</p></div>
+ <div class="three">
+  <div class="card"><h3>Moms-to-be</h3><p>Dr. Abigail is a Webster certified chiropractor as well as a genuine Gonstead chiropractor, giving pregnant mamas the gold standard of chiropractic care on every visit.</p></div>
+  <div class="card"><h3>Babies and little ones</h3><p>Dr. Thomas has completed cranial adjustment training for plagiocephaly. We have taken care of children 2 minutes old, and they are thriving.</p></div>
+  <div class="card"><h3>The whole family</h3><p>Poor health is not always about how you feel, but about your body not functioning at 100%. Nervous system care is a great resource for every age.</p></div>
+ </div>
+</div></section>
+
+<section class="alt" id="specialties"><div class="wrap">
+ <div class="center narrow"><div class="eyebrow">Our focus</div><h2>What Eden specializes in</h2></div>
+ <div class="spec">
+  <a class="card" href="https://www.edenchiropracticfl.com/pediatric-care-kids/"><h3>Pediatric</h3><p>Our mission is to provide steadfast support for a healthy and flourishing childhood.</p><span class="more">LEARN MORE ON THE CURRENT SITE</span></a>
+  <a class="card" href="https://www.edenchiropracticfl.com/pregnancy/"><h3>Pregnancy</h3><p>Prenatal chiropractic care can help your body prepare for labor and delivery, and optimize nervous system function for a healthy baby.</p><span class="more">LEARN MORE ON THE CURRENT SITE</span></a>
+  <a class="card" href="https://www.edenchiropracticfl.com/wellness-care/"><h3>Family wellness</h3><p>Nervous system care is a great resource for the whole family, from newborns to adults.</p><span class="more">LEARN MORE ON THE CURRENT SITE</span></a>
+ </div>
+ <p class="center" style="margin-top:22px;font-size:18px">Also on the current site: <a href="https://www.edenchiropracticfl.com/adhd/">ADHD</a> &middot; <a href="https://www.edenchiropracticfl.com/newborn-chiropractic-care/">Newborns</a> &middot; <a href="https://www.edenchiropracticfl.com/preconception/">Preconception</a></p>
+</div></section>
+
 <section><div class="wrap">
  <div class="center narrow"><div class="eyebrow">How it works</div><h2>No guessing. No cookie cutter adjustments.</h2>
  <p>We look for the root cause of your child's struggles and support the nervous system so the body can do what it was designed to do.</p></div>
  <div class="steps">
-  <div class="card"><h3>We listen</h3><p>We start with your story and your child's health history. You are heard, loved and cared for from the first visit.</p></div>
-  <div class="card"><h3>We look closely</h3><p>Postural assessment, palpation, instrumentation and X-rays help us find where your child's nervous system needs support.</p></div>
+  <div class="card"><h3>Free consultation, then we listen</h3><p>Book a free consultation. We start with your story, your child's health history and your questions. You are heard, loved and cared for from the first visit.</p></div>
+  <div class="card"><h3>We look closely</h3><p>The first visit takes about an hour: a detailed consultation and exam, 2 neurological assessments, and full spine X-rays if medically necessary.</p></div>
   <div class="card"><h3>We build the plan</h3><p>Specific, gentle Gonstead care designed for what your child needs, with your questions answered along the way.</p></div>
  </div>
  <p class="center" style="margin-top:28px"><a class="btn" href="#consult">What to expect at the first visit</a></p>
